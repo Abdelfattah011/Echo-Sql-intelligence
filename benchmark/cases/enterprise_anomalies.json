@@ -1,0 +1,6002 @@
+[
+    {
+        "case_id": "REAL_PATTERN_00000",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00001",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, salary FROM orders GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00002",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM sales WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00003",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM orders WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00004",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, amount FROM orders GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00005",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, id FROM employees GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00006",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM orders JOIN employees ON status=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00007",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE users SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00008",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM sales WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00009",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE employees SET salary = salary * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00010",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(age) FROM orders JOIN employees ON age=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00011",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, amount FROM orders GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00012",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET amount = amount * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00013",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE employees SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00014",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00015",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, id FROM employees GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00016",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM users JOIN employees ON amount=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00017",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, age FROM transactions GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00018",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(id) FROM users JOIN sales ON id=amount WHERE amount > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00019",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(age) FROM employees JOIN sales ON age=status WHERE status > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00020",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET salary = salary * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00021",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, salary FROM users GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00022",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00023",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM users WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00024",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, age FROM sales GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00025",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM users WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00026",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, id FROM employees GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00027",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status, age FROM employees GROUP BY status",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00028",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM users WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00029",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM orders JOIN sales ON amount=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00030",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM sales WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00031",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00032",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00033",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM employees JOIN sales ON status=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00034",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM transactions WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00035",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET salary = salary * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00036",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM users WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00037",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00038",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00039",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(id) FROM sales JOIN transactions ON id=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00040",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET salary = salary * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00041",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00042",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status FROM employees WHERE AVG(status) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00043",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id, amount FROM sales GROUP BY id",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00044",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM orders JOIN employees ON status=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00045",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM transactions WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00046",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00047",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM sales JOIN employees ON status=amount WHERE amount > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00048",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM orders JOIN employees ON status=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00049",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00050",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM transactions JOIN orders ON status=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00051",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary FROM employees WHERE AVG(salary) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00052",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET amount = amount * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00053",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(id) FROM users JOIN sales ON id=amount WHERE amount > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00054",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(age) FROM orders JOIN transactions ON age=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00055",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM transactions WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00056",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM orders WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00057",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE status = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00058",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM sales WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00059",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM transactions WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00060",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, id FROM transactions GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00061",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, amount FROM employees GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00062",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, id FROM transactions GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00063",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET id = id * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00064",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00065",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(age) FROM users JOIN orders ON age=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00066",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM sales WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00067",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM transactions JOIN employees ON status=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00068",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, salary FROM transactions GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00069",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE employees SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00070",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM sales WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00071",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00072",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, amount FROM sales GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00073",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status FROM sales WHERE AVG(status) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00074",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(id) FROM employees JOIN transactions ON id=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00075",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET salary = salary * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00076",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status FROM transactions WHERE AVG(status) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00077",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE users SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00078",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00079",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM orders WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00080",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM users WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00081",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00082",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00083",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM transactions JOIN sales ON status=amount WHERE amount > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00084",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET id = id * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00085",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, status FROM transactions GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00086",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM transactions WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00087",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00088",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, salary FROM employees GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00089",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET id = id * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00090",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, amount FROM transactions GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00091",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, status FROM users GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00092",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id, age FROM users GROUP BY id",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00093",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM users WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00094",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM transactions WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00095",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET salary = salary * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00096",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status, id FROM employees GROUP BY status",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00097",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM users WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00098",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM transactions JOIN employees ON status=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00099",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM sales JOIN orders ON status=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00100",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(salary) FROM transactions JOIN sales ON salary=amount WHERE amount > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00101",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE employees SET amount = amount * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00102",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(salary) FROM sales JOIN employees ON salary=status WHERE status > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00103",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM sales WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00104",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM sales WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00105",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE status = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00106",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET id = id * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00107",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, amount FROM employees GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00108",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM users WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00109",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status FROM transactions WHERE AVG(status) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00110",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE status = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00111",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id, age FROM employees GROUP BY id",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00112",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(salary) FROM orders JOIN transactions ON salary=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00113",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00114",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, id FROM orders GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00115",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status FROM orders WHERE AVG(status) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00116",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, salary FROM sales GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00117",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, amount FROM transactions GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00118",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET amount = amount * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00119",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM transactions WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00120",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00121",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, salary FROM employees GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00122",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM employees JOIN orders ON status=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00123",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM users JOIN sales ON amount=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00124",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, age FROM users GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00125",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM sales WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00126",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, status FROM orders GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00127",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM sales WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00128",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00129",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET id = id * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00130",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status FROM employees WHERE AVG(status) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00131",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, amount FROM transactions GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00132",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE users SET id = id * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00133",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status FROM employees WHERE AVG(status) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00134",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM employees WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00135",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(salary) FROM users JOIN employees ON salary=status WHERE status > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00136",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM transactions WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00137",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(salary) FROM transactions JOIN users ON salary=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00138",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM sales JOIN orders ON status=status WHERE status > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00139",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(salary) FROM users JOIN transactions ON salary=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00140",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM users WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00141",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM transactions WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00142",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary FROM users WHERE AVG(salary) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00143",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM orders JOIN employees ON amount=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00144",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM sales WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00145",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, id FROM employees GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00146",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM transactions WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00147",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, id FROM transactions GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00148",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM transactions WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00149",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00150",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id, status FROM orders GROUP BY id",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00151",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE users SET salary = salary * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00152",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id, amount FROM transactions GROUP BY id",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00153",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status, age FROM orders GROUP BY status",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00154",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET amount = amount * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00155",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, id FROM users GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00156",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(salary) FROM users JOIN transactions ON salary=amount WHERE amount > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00157",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET salary = salary * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00158",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, id FROM orders GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00159",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, id FROM orders GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00160",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00161",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE status = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00162",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE status = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00163",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET amount = amount * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00164",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM transactions WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00165",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, status FROM sales GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00166",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(age) FROM employees JOIN users ON age=amount WHERE amount > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00167",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET amount = amount * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00168",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00169",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE status = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00170",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, age FROM users GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00171",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE users SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00172",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET salary = salary * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00173",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM transactions WHERE status = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00174",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(salary) FROM users JOIN orders ON salary=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00175",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE users SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00176",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM sales WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00177",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM sales WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00178",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE users SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00179",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(age) FROM employees JOIN users ON age=amount WHERE amount > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00180",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(age) FROM sales JOIN employees ON age=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00181",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, age FROM users GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00182",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(age) FROM employees JOIN transactions ON age=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00183",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM employees WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00184",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status FROM transactions WHERE AVG(status) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00185",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM users JOIN orders ON amount=status WHERE status > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00186",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00187",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET id = id * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00188",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE employees SET id = id * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00189",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM transactions WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00190",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, status FROM transactions GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00191",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE employees SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00192",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, salary FROM users GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00193",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM users JOIN orders ON amount=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00194",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, status FROM transactions GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00195",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM transactions JOIN orders ON amount=status WHERE status > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00196",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, age FROM employees GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00197",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status FROM sales WHERE AVG(status) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00198",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM orders JOIN sales ON status=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00199",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM transactions WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00200",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM transactions WHERE status = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00201",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM employees WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00202",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(id) FROM users JOIN orders ON id=amount WHERE amount > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00203",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, id FROM orders GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00204",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET amount = amount * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00205",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM employees WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00206",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status FROM sales WHERE AVG(status) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00207",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM sales WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00208",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(id) FROM employees JOIN users ON id=status WHERE status > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00209",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status FROM orders WHERE AVG(status) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00210",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status, id FROM sales GROUP BY status",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00211",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE users SET salary = salary * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00212",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00213",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status, amount FROM users GROUP BY status",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00214",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary FROM employees WHERE AVG(salary) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00215",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET amount = amount * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00216",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(salary) FROM users JOIN sales ON salary=status WHERE status > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00217",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, amount FROM orders GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00218",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM transactions WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00219",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, amount FROM orders GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00220",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status FROM sales WHERE AVG(status) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00221",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, status FROM transactions GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00222",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE status = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00223",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00224",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM transactions WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00225",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE users SET id = id * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00226",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(id) FROM users JOIN orders ON id=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00227",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status FROM transactions WHERE AVG(status) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00228",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, id FROM employees GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00229",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE status = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00230",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(salary) FROM transactions JOIN orders ON salary=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00231",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, status FROM sales GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00232",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM transactions WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00233",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM users WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00234",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM employees WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00235",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE users SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00236",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM transactions WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00237",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00238",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00239",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, amount FROM transactions GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00240",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00241",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(salary) FROM transactions JOIN employees ON salary=status WHERE status > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00242",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary FROM sales WHERE AVG(salary) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00243",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE status = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00244",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id, age FROM users GROUP BY id",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00245",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM employees JOIN sales ON status=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00246",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id, status FROM sales GROUP BY id",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00247",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00248",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE users SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00249",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM transactions JOIN users ON amount=amount WHERE amount > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00250",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, id FROM employees GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00251",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM transactions JOIN employees ON status=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00252",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(salary) FROM transactions JOIN orders ON salary=status WHERE status > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00253",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM employees WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00254",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, amount FROM employees GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00255",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, status FROM users GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00256",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM orders WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00257",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, id FROM users GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00258",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM transactions JOIN employees ON amount=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00259",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00260",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET id = id * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00261",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM orders WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00262",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, id FROM orders GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00263",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status FROM employees WHERE AVG(status) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00264",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM users WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00265",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00266",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM users WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00267",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(age) FROM orders JOIN users ON age=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00268",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM transactions WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00269",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET id = id * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00270",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE employees SET salary = salary * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00271",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM orders WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00272",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00273",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM sales WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00274",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00275",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM employees WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00276",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00277",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, amount FROM employees GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00278",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM transactions WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00279",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM transactions WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00280",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET id = id * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00281",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(id) FROM transactions JOIN employees ON id=status WHERE status > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00282",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, salary FROM orders GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00283",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status FROM sales WHERE AVG(status) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00284",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00285",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(salary) FROM employees JOIN orders ON salary=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00286",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00287",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00288",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, id FROM sales GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00289",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM users WHERE status = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00290",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM users WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00291",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE users SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00292",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary FROM sales WHERE AVG(salary) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00293",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET amount = amount * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00294",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary FROM employees WHERE AVG(salary) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00295",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM transactions WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00296",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM transactions WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00297",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, amount FROM users GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00298",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE employees SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00299",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary FROM employees WHERE AVG(salary) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00300",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(age) FROM employees JOIN sales ON age=status WHERE status > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00301",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE users SET amount = amount * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00302",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary FROM users WHERE AVG(salary) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00303",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(id) FROM sales JOIN orders ON id=status WHERE status > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00304",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE status = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00305",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(age) FROM transactions JOIN sales ON age=amount WHERE amount > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00306",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00307",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, amount FROM transactions GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00308",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE users SET amount = amount * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00309",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, id FROM users GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00310",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM employees WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00311",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00312",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00313",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE employees SET salary = salary * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00314",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00315",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM transactions WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00316",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id, salary FROM transactions GROUP BY id",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00317",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status, amount FROM orders GROUP BY status",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00318",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM users WHERE status = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00319",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE users SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00320",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, salary FROM users GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00321",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(id) FROM employees JOIN orders ON id=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00322",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(id) FROM employees JOIN users ON id=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00323",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status FROM transactions WHERE AVG(status) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00324",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary FROM sales WHERE AVG(salary) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00325",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00326",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00327",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00328",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM users JOIN sales ON amount=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00329",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM transactions WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00330",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE users SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00331",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status, status FROM orders GROUP BY status",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00332",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(age) FROM transactions JOIN orders ON age=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00333",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status, id FROM transactions GROUP BY status",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00334",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary FROM employees WHERE AVG(salary) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00335",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM orders WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00336",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00337",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET amount = amount * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00338",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(salary) FROM employees JOIN sales ON salary=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00339",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, id FROM users GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00340",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, salary FROM employees GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00341",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM users WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00342",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM sales WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00343",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, id FROM sales GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00344",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM users WHERE status = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00345",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET salary = salary * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00346",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM orders JOIN employees ON amount=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00347",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM transactions WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00348",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00349",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM orders WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00350",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, id FROM employees GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00351",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, salary FROM sales GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00352",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM orders JOIN transactions ON amount=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00353",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status FROM sales WHERE AVG(status) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00354",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id, status FROM users GROUP BY id",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00355",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id, id FROM transactions GROUP BY id",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00356",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM sales WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00357",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET salary = salary * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00358",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM transactions WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00359",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM users WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00360",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(salary) FROM orders JOIN sales ON salary=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00361",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM transactions JOIN orders ON amount=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00362",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET id = id * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00363",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, salary FROM users GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00364",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00365",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM transactions WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00366",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM sales WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00367",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00368",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary FROM sales WHERE AVG(salary) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00369",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, salary FROM orders GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00370",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status, age FROM employees GROUP BY status",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00371",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, age FROM orders GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00372",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, salary FROM employees GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00373",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM sales WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00374",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00375",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM orders WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00376",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00377",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status, status FROM sales GROUP BY status",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00378",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary FROM employees WHERE AVG(salary) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00379",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET salary = salary * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00380",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00381",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(id) FROM sales JOIN orders ON id=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00382",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00383",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET id = id * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00384",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, status FROM orders GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00385",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE employees SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00386",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00387",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM orders WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00388",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(salary) FROM sales JOIN transactions ON salary=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00389",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00390",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(id) FROM orders JOIN employees ON id=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00391",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET amount = amount * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00392",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM users JOIN orders ON amount=status WHERE status > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00393",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(id) FROM orders JOIN sales ON id=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00394",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM transactions WHERE status = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00395",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM employees WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00396",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, id FROM orders GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00397",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00398",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00399",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM employees JOIN orders ON status=amount WHERE amount > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00400",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM employees WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00401",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM users WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00402",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00403",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE employees SET amount = amount * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00404",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00405",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM sales WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00406",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM sales WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00407",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00408",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00409",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM transactions JOIN sales ON status=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00410",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, amount FROM employees GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00411",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM transactions JOIN employees ON amount=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00412",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM users JOIN sales ON status=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00413",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, age FROM transactions GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00414",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(salary) FROM users JOIN transactions ON salary=status WHERE status > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00415",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00416",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM users WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00417",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM employees WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00418",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM sales WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00419",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE employees SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00420",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00421",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM transactions WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00422",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE users SET amount = amount * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00423",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(salary) FROM sales JOIN employees ON salary=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00424",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(salary) FROM sales JOIN orders ON salary=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00425",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE users SET salary = salary * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00426",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status FROM sales WHERE AVG(status) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00427",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status FROM transactions WHERE AVG(status) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00428",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM orders WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00429",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary FROM employees WHERE AVG(salary) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00430",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM users JOIN sales ON status=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00431",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00432",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(id) FROM transactions JOIN users ON id=status WHERE status > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00433",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET salary = salary * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00434",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(age) FROM sales JOIN orders ON age=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00435",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE status = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00436",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE users SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00437",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET salary = salary * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00438",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM orders JOIN employees ON amount=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00439",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00440",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM orders WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00441",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary FROM orders WHERE AVG(salary) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00442",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, salary FROM orders GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00443",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(id) FROM employees JOIN sales ON id=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00444",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id, age FROM employees GROUP BY id",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00445",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM orders WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00446",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM orders WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00447",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(salary) FROM transactions JOIN orders ON salary=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00448",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM users WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00449",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00450",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(age) FROM users JOIN transactions ON age=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00451",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE users SET salary = salary * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00452",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, id FROM transactions GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00453",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00454",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status FROM transactions WHERE AVG(status) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00455",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status FROM employees WHERE AVG(status) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00456",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, status FROM employees GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00457",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM orders JOIN sales ON status=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00458",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE employees SET amount = amount * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00459",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM orders JOIN transactions ON status=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00460",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM employees JOIN orders ON amount=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00461",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM employees WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00462",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, salary FROM sales GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00463",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM users JOIN employees ON status=amount WHERE amount > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00464",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, age FROM employees GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00465",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM sales WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00466",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET amount = amount * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00467",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status FROM transactions WHERE AVG(status) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00468",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00469",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00470",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary FROM orders WHERE AVG(salary) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00471",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(age) FROM orders JOIN employees ON age=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00472",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM transactions WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00473",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, amount FROM transactions GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00474",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status FROM transactions WHERE AVG(status) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00475",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET id = id * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00476",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM users WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00477",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM transactions JOIN users ON status=status WHERE status > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00478",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, age FROM sales GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00479",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id, amount FROM transactions GROUP BY id",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00480",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM sales JOIN orders ON status=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00481",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status, amount FROM employees GROUP BY status",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00482",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, id FROM transactions GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00483",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id, salary FROM employees GROUP BY id",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00484",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, amount FROM users GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00485",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00486",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(age) FROM transactions JOIN orders ON age=amount WHERE amount > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00487",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM transactions WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00488",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(salary) FROM orders JOIN transactions ON salary=status WHERE status > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00489",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id, amount FROM orders GROUP BY id",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00490",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00491",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM transactions WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00492",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET salary = salary * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00493",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM users WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00494",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM sales JOIN users ON status=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00495",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM employees WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00496",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, salary FROM employees GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00497",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(salary) FROM orders JOIN employees ON salary=amount WHERE amount > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00498",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00499",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(age) FROM users JOIN orders ON age=status WHERE status > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00500",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM transactions WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00501",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00502",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM users WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00503",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, status FROM sales GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00504",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(id) FROM sales JOIN users ON id=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00505",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00506",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00507",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM users JOIN orders ON amount=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00508",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM users WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00509",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM users WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00510",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00511",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM users WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00512",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, salary FROM sales GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00513",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary FROM orders WHERE AVG(salary) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00514",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, status FROM employees GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00515",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00516",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id, amount FROM orders GROUP BY id",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00517",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(salary) FROM sales JOIN transactions ON salary=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00518",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM users WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00519",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status FROM users WHERE AVG(status) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00520",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE users SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00521",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, id FROM employees GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00522",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM users WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00523",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET id = id * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00524",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM transactions JOIN users ON status=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00525",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE status = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00526",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(salary) FROM employees JOIN transactions ON salary=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00527",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM sales JOIN employees ON status=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00528",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET amount = amount * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00529",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM orders JOIN employees ON amount=status WHERE status > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00530",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM orders WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00531",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM users WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00532",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id, status FROM sales GROUP BY id",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00533",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM users WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00534",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00535",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET id = id * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00536",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM transactions WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00537",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM users WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00538",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(id) FROM orders JOIN employees ON id=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00539",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM employees JOIN sales ON status=status WHERE status > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00540",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status, id FROM employees GROUP BY status",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00541",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status, age FROM orders GROUP BY status",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00542",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, age FROM sales GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00543",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET salary = salary * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00544",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(salary) FROM orders JOIN sales ON salary=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00545",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE users SET salary = salary * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00546",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00547",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00548",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00549",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, amount FROM employees GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00550",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM users WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00551",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00552",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00553",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00554",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM transactions JOIN sales ON amount=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00555",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM transactions WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00556",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET id = id * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00557",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id, id FROM orders GROUP BY id",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00558",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE users SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00559",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM users WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00560",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM transactions WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00561",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM transactions JOIN users ON amount=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00562",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00563",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary FROM transactions WHERE AVG(salary) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00564",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id, amount FROM employees GROUP BY id",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00565",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM sales WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00566",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM sales JOIN employees ON amount=amount WHERE amount > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00567",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET salary = salary * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00568",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM sales JOIN orders ON amount=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00569",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM users WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00570",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00571",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary FROM employees WHERE AVG(salary) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00572",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00573",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET id = id * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00574",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM transactions WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00575",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status, id FROM employees GROUP BY status",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00576",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status FROM orders WHERE AVG(status) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00577",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status FROM sales WHERE AVG(status) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00578",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00579",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM orders WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00580",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET salary = salary * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00581",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status, status FROM users GROUP BY status",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00582",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status, salary FROM sales GROUP BY status",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00583",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM users WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00584",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00585",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00586",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary FROM transactions WHERE AVG(salary) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00587",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00588",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00589",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(age) FROM employees JOIN orders ON age=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00590",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM orders WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00591",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET salary = salary * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00592",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, age FROM sales GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00593",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, status FROM employees GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00594",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00595",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM users WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00596",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM sales WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00597",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM transactions WHERE status = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00598",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE users SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00599",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00600",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM users WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00601",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM employees WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00602",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status, salary FROM users GROUP BY status",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00603",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(salary) FROM users JOIN transactions ON salary=amount WHERE amount > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00604",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM users JOIN sales ON amount=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00605",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(age) FROM employees JOIN orders ON age=amount WHERE amount > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00606",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM orders WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00607",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM users WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00608",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET amount = amount * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00609",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id, id FROM users GROUP BY id",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00610",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, id FROM orders GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00611",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00612",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE status = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00613",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary FROM sales WHERE AVG(salary) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00614",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, salary FROM orders GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00615",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(salary) FROM sales JOIN orders ON salary=status WHERE status > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00616",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, status FROM employees GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00617",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id, id FROM orders GROUP BY id",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00618",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, id FROM transactions GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00619",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM transactions WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00620",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00621",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary FROM transactions WHERE AVG(salary) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00622",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary FROM transactions WHERE AVG(salary) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00623",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE employees SET id = id * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00624",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, amount FROM users GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00625",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE users SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00626",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET id = id * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00627",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary FROM transactions WHERE AVG(salary) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00628",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, status FROM transactions GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00629",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM transactions WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00630",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id, amount FROM users GROUP BY id",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00631",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM transactions WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00632",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM transactions JOIN employees ON amount=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00633",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00634",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(id) FROM users JOIN employees ON id=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00635",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET id = id * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00636",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00637",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM sales WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00638",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET id = id * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00639",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status, status FROM sales GROUP BY status",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00640",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM users WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00641",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id, status FROM users GROUP BY id",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00642",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary FROM transactions WHERE AVG(salary) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00643",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE employees SET id = id * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00644",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, status FROM orders GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00645",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00646",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM users WHERE status = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00647",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM employees JOIN orders ON status=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00648",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM users WHERE status = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00649",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM users JOIN orders ON status=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00650",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM employees JOIN orders ON status=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00651",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM users JOIN employees ON amount=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00652",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM transactions JOIN users ON amount=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00653",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status FROM sales WHERE AVG(status) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00654",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(age) FROM orders JOIN users ON age=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00655",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status, amount FROM users GROUP BY status",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00656",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status, salary FROM sales GROUP BY status",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00657",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(age) FROM employees JOIN users ON age=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00658",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(id) FROM sales JOIN transactions ON id=amount WHERE amount > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00659",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, amount FROM sales GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00660",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(salary) FROM orders JOIN employees ON salary=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00661",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(salary) FROM transactions JOIN employees ON salary=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00662",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM users WHERE status = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00663",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00664",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM transactions WHERE status = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00665",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM orders JOIN users ON amount=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00666",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(salary) FROM transactions JOIN sales ON salary=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00667",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00668",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM orders WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00669",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM users WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00670",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(age) FROM orders JOIN employees ON age=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00671",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM users WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00672",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM transactions WHERE status = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00673",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM employees WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00674",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, salary FROM employees GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00675",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(salary) FROM users JOIN sales ON salary=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00676",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id, id FROM orders GROUP BY id",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00677",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM users JOIN transactions ON amount=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00678",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id, status FROM orders GROUP BY id",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00679",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00680",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET salary = salary * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00681",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, amount FROM orders GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00682",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM transactions WHERE status = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00683",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET salary = salary * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00684",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00685",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00686",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status, age FROM employees GROUP BY status",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00687",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(id) FROM users JOIN employees ON id=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00688",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, status FROM employees GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00689",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, salary FROM employees GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00690",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM sales WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00691",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00692",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, id FROM users GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00693",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00694",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status FROM users WHERE AVG(status) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00695",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE users SET id = id * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00696",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE users SET id = id * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00697",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM sales WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00698",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(id) FROM users JOIN orders ON id=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00699",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE employees SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00700",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE users SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00701",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, status FROM sales GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00702",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00703",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, amount FROM transactions GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00704",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, status FROM sales GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00705",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status, id FROM users GROUP BY status",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00706",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00707",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, amount FROM employees GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00708",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, status FROM employees GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00709",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM users JOIN transactions ON amount=amount WHERE amount > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00710",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00711",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00712",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00713",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status, id FROM transactions GROUP BY status",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00714",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, age FROM orders GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00715",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, age FROM orders GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00716",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status, id FROM sales GROUP BY status",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00717",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary FROM users WHERE AVG(salary) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00718",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM transactions JOIN users ON status=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00719",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00720",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM sales WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00721",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00722",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00723",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM transactions WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00724",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(id) FROM orders JOIN transactions ON id=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00725",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM employees WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00726",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM users JOIN sales ON status=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00727",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE users SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00728",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00729",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary FROM transactions WHERE AVG(salary) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00730",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE employees SET amount = amount * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00731",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(salary) FROM users JOIN orders ON salary=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00732",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(salary) FROM orders JOIN users ON salary=amount WHERE amount > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00733",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(age) FROM transactions JOIN sales ON age=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00734",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(salary) FROM orders JOIN users ON salary=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00735",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM users JOIN orders ON status=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00736",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary FROM transactions WHERE AVG(salary) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00737",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM employees WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00738",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00739",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM transactions WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00740",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM sales WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00741",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00742",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00743",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary FROM transactions WHERE AVG(salary) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00744",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE status = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00745",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, status FROM users GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00746",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM transactions WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00747",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM sales WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00748",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00749",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM sales JOIN transactions ON amount=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00750",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, age FROM transactions GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00751",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE users SET salary = salary * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00752",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, id FROM transactions GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00753",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM orders WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00754",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM sales JOIN transactions ON amount=amount WHERE amount > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00755",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM transactions WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00756",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, status FROM users GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00757",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00758",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary FROM sales WHERE AVG(salary) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00759",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET id = id * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00760",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE users SET id = id * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00761",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00762",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM employees JOIN sales ON amount=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00763",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, amount FROM transactions GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00764",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(age) FROM sales JOIN orders ON age=amount WHERE amount > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00765",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(age) FROM sales JOIN users ON age=status WHERE status > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00766",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status FROM users WHERE AVG(status) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00767",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00768",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00769",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM transactions JOIN orders ON status=amount WHERE amount > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00770",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM employees JOIN transactions ON amount=status WHERE status > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00771",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary FROM sales WHERE AVG(salary) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00772",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary FROM sales WHERE AVG(salary) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00773",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET salary = salary * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00774",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00775",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM sales WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00776",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(age) FROM orders JOIN employees ON age=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00777",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM transactions WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00778",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM users WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00779",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM transactions WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00780",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status, salary FROM orders GROUP BY status",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00781",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary FROM employees WHERE AVG(salary) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00782",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(age) FROM transactions JOIN sales ON age=status WHERE status > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00783",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id, age FROM transactions GROUP BY id",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00784",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00785",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM users WHERE status = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00786",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET id = id * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00787",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE employees SET salary = salary * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00788",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM transactions WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00789",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM users WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00790",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE status = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00791",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM users WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00792",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM employees WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00793",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, id FROM transactions GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00794",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00795",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, salary FROM transactions GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00796",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM transactions JOIN employees ON amount=amount WHERE amount > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00797",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00798",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00799",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(age) FROM sales JOIN orders ON age=amount WHERE amount > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00800",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, amount FROM transactions GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00801",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status, age FROM transactions GROUP BY status",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00802",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00803",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status, age FROM employees GROUP BY status",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00804",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM users WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00805",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(age) FROM employees JOIN orders ON age=amount WHERE amount > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00806",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM users JOIN transactions ON amount=amount WHERE amount > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00807",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE employees SET amount = amount * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00808",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary FROM orders WHERE AVG(salary) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00809",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM users WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00810",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET id = id * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00811",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(age) FROM users JOIN employees ON age=status WHERE status > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00812",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status, age FROM users GROUP BY status",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00813",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(id) FROM transactions JOIN orders ON id=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00814",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM sales WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00815",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE employees SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00816",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id, status FROM employees GROUP BY id",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00817",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status, status FROM orders GROUP BY status",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00818",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM orders WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00819",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(id) FROM sales JOIN orders ON id=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00820",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary FROM sales WHERE AVG(salary) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00821",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM transactions WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00822",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM users WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00823",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(id) FROM transactions JOIN employees ON id=status WHERE status > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00824",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM transactions WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00825",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, status FROM orders GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00826",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00827",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00828",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM transactions JOIN orders ON status=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00829",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM employees WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00830",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status FROM users WHERE AVG(status) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00831",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id, status FROM employees GROUP BY id",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00832",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status, id FROM orders GROUP BY status",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00833",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00834",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM users WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00835",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00836",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM transactions WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00837",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE employees SET id = id * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00838",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM employees WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00839",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM transactions WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00840",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(age) FROM orders JOIN employees ON age=status WHERE status > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00841",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, amount FROM users GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00842",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM orders JOIN sales ON amount=status WHERE status > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00843",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00844",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status, salary FROM orders GROUP BY status",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00845",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM sales WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00846",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id, status FROM sales GROUP BY id",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00847",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(salary) FROM transactions JOIN sales ON salary=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00848",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, status FROM orders GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00849",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00850",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(salary) FROM users JOIN sales ON salary=amount WHERE amount > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00851",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, age FROM users GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00852",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM transactions WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00853",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET id = id * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00854",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(id) FROM sales JOIN transactions ON id=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00855",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, age FROM sales GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00856",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status, salary FROM orders GROUP BY status",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00857",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE users SET amount = amount * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00858",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(age) FROM employees JOIN orders ON age=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00859",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id, salary FROM users GROUP BY id",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00860",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM employees WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00861",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM users WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00862",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET amount = amount * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00863",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(salary) FROM users JOIN employees ON salary=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00864",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM employees WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00865",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00866",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM users WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00867",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00868",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(age) FROM employees JOIN sales ON age=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00869",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM users WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00870",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, status FROM sales GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00871",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET salary = salary * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00872",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(age) FROM sales JOIN transactions ON age=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00873",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM transactions WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00874",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM users WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00875",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(id) FROM sales JOIN users ON id=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00876",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id, salary FROM transactions GROUP BY id",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00877",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(age) FROM transactions JOIN users ON age=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00878",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET salary = salary * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00879",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(id) FROM employees JOIN users ON id=id WHERE id > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00880",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00881",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(salary) FROM sales JOIN orders ON salary=status WHERE status > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00882",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, status FROM employees GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00883",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE users SET salary = salary * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00884",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM employees JOIN orders ON status=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00885",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(age) FROM employees JOIN orders ON age=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00886",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE users SET amount = amount * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00887",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM transactions WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00888",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, status FROM users GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00889",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM employees WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00890",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status FROM transactions WHERE AVG(status) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00891",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET salary = salary * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00892",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET salary = salary * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00893",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(id) FROM transactions JOIN users ON id=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00894",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM sales WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00895",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00896",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(id) FROM employees JOIN orders ON id=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00897",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status, age FROM employees GROUP BY status",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00898",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00899",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE employees SET amount = amount * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00900",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET salary = salary * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00901",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(id) FROM users JOIN transactions ON id=amount WHERE amount > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00902",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status FROM sales WHERE AVG(status) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00903",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM transactions WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00904",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET id = id * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00905",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00906",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM transactions WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00907",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, id FROM orders GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00908",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00909",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(id) FROM sales JOIN employees ON id=amount WHERE amount > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00910",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM users WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00911",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00912",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM orders JOIN transactions ON amount=status WHERE status > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00913",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00914",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM transactions JOIN users ON status=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00915",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00916",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status FROM users WHERE AVG(status) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00917",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM employees WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00918",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status FROM sales WHERE AVG(status) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00919",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00920",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE employees SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00921",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00922",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00923",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, age FROM orders GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00924",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM sales JOIN employees ON amount=status WHERE status > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00925",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET amount = amount * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00926",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(id) FROM sales JOIN employees ON id=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00927",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, age FROM orders GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00928",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status FROM sales WHERE AVG(status) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00929",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00930",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM orders WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00931",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status FROM sales WHERE AVG(status) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00932",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, age FROM sales GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00933",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00934",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id, id FROM employees GROUP BY id",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00935",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00936",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET id = id * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00937",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM transactions WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00938",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00939",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, id FROM employees GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00940",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM users WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00941",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM transactions JOIN orders ON status=status WHERE status > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00942",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, id FROM users GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00943",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status, salary FROM sales GROUP BY status",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00944",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary FROM orders WHERE AVG(salary) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00945",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(id) FROM orders JOIN employees ON id=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00946",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE status = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00947",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, status FROM users GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00948",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM users JOIN sales ON status=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00949",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00950",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(id) FROM sales JOIN orders ON id=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00951",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary FROM transactions WHERE AVG(salary) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00952",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM transactions WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00953",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM users WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00954",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, age FROM users GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00955",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM employees JOIN transactions ON amount=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00956",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE employees SET salary = salary * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00957",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE employees SET id = id * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00958",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(age) FROM users JOIN orders ON age=status WHERE status > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00959",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00960",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(amount) FROM employees JOIN sales ON amount=status WHERE status > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00961",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE employees SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00962",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET amount = amount * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00963",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00964",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM users WHERE status = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00965",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status FROM transactions WHERE AVG(status) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00966",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE employees SET id = id * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00967",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, id FROM users GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00968",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT id FROM users WHERE AVG(id) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00969",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM sales WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00970",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, age FROM users GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00971",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE status = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00972",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE salary = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00973",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM users WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00974",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM transactions JOIN employees ON status=amount WHERE amount > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00975",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(status) FROM employees JOIN transactions ON status=salary WHERE salary > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00976",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status, id FROM users GROUP BY status",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00977",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET status = status * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00978",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM orders WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00979",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, status FROM transactions GROUP BY age",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00980",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(id) FROM orders JOIN sales ON id=age WHERE age > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00981",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE status = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00982",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary FROM employees WHERE AVG(salary) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00983",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE transactions SET id = id * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00984",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE orders SET salary = salary * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00985",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM users WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00986",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age FROM sales WHERE AVG(age) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00987",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status, id FROM sales GROUP BY status",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00988",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary FROM users WHERE AVG(salary) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00989",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM sales WHERE id = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00990",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status, status FROM employees GROUP BY status",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00991",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM employees WHERE amount = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00992",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount FROM employees WHERE AVG(amount) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00993",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT * FROM orders WHERE age = NULL",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00994",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "UPDATE sales SET age = age * 1.1",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00995",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT status FROM orders WHERE AVG(status) > 10",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00996",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT SUM(age) FROM transactions JOIN employees ON age=status WHERE status > 100",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00997",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT salary, id FROM users GROUP BY salary",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00998",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT amount, age FROM orders GROUP BY amount",
+        "is_clean": false
+    },
+    {
+        "case_id": "REAL_PATTERN_00999",
+        "bug_type": "Enterprise Anomaly",
+        "sql": "SELECT age, status FROM sales GROUP BY age",
+        "is_clean": false
+    }
+]

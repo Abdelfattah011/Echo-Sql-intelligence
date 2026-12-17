@@ -1,0 +1,72 @@
+[
+    {
+        "case_id": "real_semantic_01",
+        "bug_type": "Unnecessary DISTINCT",
+        "sql": "SELECT DISTINCT u.id, u.name FROM users u JOIN orders o ON u.id = o.customer_id;",
+        "is_clean": false,
+        "description": "Using DISTINCT to mask duplicate rows caused by an un-aggregated one-to-many join."
+    },
+    {
+        "case_id": "real_semantic_02",
+        "bug_type": "Non-grouped column",
+        "sql": "SELECT department_id, name, AVG(salary) FROM employees GROUP BY department_id;",
+        "is_clean": false,
+        "description": "Column 'name' appears in SELECT but is not in GROUP BY."
+    },
+    {
+        "case_id": "real_logic_01",
+        "bug_type": "Reversed BETWEEN",
+        "sql": "SELECT * FROM orders WHERE total BETWEEN 1000 AND 100;",
+        "is_clean": false,
+        "description": "BETWEEN bounds are reversed, yielding an empty result set."
+    },
+    {
+        "case_id": "real_logic_02",
+        "bug_type": "NULL Comparison",
+        "sql": "SELECT * FROM users WHERE email = NULL;",
+        "is_clean": false,
+        "description": "Comparing to NULL with '=' always yields UNKNOWN (no rows)."
+    },
+    {
+        "case_id": "real_semantic_03",
+        "bug_type": "Key Type Mismatch",
+        "sql": "SELECT * FROM orders o JOIN customers_text c ON o.customer_id = c.customer_id;",
+        "is_clean": false,
+        "description": "Integer key joined to a text key causing full scans or silent cast failures."
+    },
+    {
+        "case_id": "real_logic_03",
+        "bug_type": "Contradictory AND",
+        "sql": "SELECT * FROM employees WHERE department = 'IT' AND department = 'HR';",
+        "is_clean": false,
+        "description": "Column cannot have two different values simultaneously for a single row."
+    },
+    {
+        "case_id": "real_semantic_04",
+        "bug_type": "Aggregate in WHERE",
+        "sql": "SELECT department_id, COUNT(*) FROM employees WHERE COUNT(*) > 5 GROUP BY department_id;",
+        "is_clean": false,
+        "description": "Aggregate function used in WHERE instead of HAVING."
+    },
+    {
+        "case_id": "real_syntax_01",
+        "bug_type": "Missing FROM",
+        "sql": "SELECT id, name employees WHERE salary > 50000;",
+        "is_clean": false,
+        "description": "Table name mistakenly placed in the projection list without FROM."
+    },
+    {
+        "case_id": "real_syntax_02",
+        "bug_type": "Invalid Operator",
+        "sql": "SELECT * FROM products WHERE price === 100;",
+        "is_clean": false,
+        "description": "JavaScript-style triple equals used instead of SQL '='."
+    },
+    {
+        "case_id": "real_syntax_03",
+        "bug_type": "Missing Comma",
+        "sql": "SELECT id name email FROM users;",
+        "is_clean": false,
+        "description": "Space-separated column list without required commas."
+    }
+]

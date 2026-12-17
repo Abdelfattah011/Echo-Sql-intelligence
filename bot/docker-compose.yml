@@ -1,0 +1,107 @@
+# ECHO Slack Bot - Docker Compose
+# Run with: docker compose -f bot/docker-compose.yml up --build -d
+
+services:
+  echo-bot:
+    build:
+      context: ..
+      dockerfile: bot/Dockerfile
+    image: echo-bot:latest
+    container_name: echo-bot
+    environment:
+      - SLACK_BOT_TOKEN=${SLACK_BOT_TOKEN}
+      - SLACK_SIGNING_SECRET=${SLACK_SIGNING_SECRET}
+      - SLACK_APP_TOKEN=${SLACK_APP_TOKEN}
+      - ECHO_API_URL=http://api:8000
+      - ECHO_API_TIMEOUT=30
+      - PII_SCRUBBING_ENABLED=true
+      - BOT_NAME=Echo
+      - BOT_EMOJI=◈
+      - LOG_LEVEL=INFO
+      - LOG_FORMAT=json
+      - GITHUB_WEBHOOK_SECRET=${GITHUB_WEBHOOK_SECRET}
+      - PR_ANALYSIS_ENABLED=true
+      - PRIMARY_COLOR=#00d4ff
+      - SECONDARY_COLOR=#7c3aed
+      - ACCENT_COLOR=#f59e0b
+    ports:
+      - "8080:8080"
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8080/health')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+  # API service (shared with main docker-compose)
+  api:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    image: echo-app
+    command: uvicorn api.main:app --host 0.0.0.0 --port 8000
+    environment:
+      - DATABASE_URL=postgresql://echo:echo@postgres:5432/echo
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
+    restart: unless-stopped
+
+  postgres:
+    image: postgres:16
+    environment:
+      - POSTGRES_USER=echo
+      - POSTGRES_PASSWORD=echo
+      - POSTGRES_DB=echo
+    ports:
+      - "5433:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ../db/migrations:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U echo -d echo"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+
+  ollama:
+    image: ollama/ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama:/root/.ollama
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+
+  ollama-pull:
+    image: ollama/ollama
+    entrypoint: ["/bin/sh", "-c"]
+    command: ["ollama pull $${MODEL:-llama3.2}"]
+    environment:
+      - OLLAMA_HOST=http://ollama:11434
+      - MODEL=llama3.2
+    depends_on:
+      ollama:
+        condition: service_healthy
+    restart: "no"
+
+volumes:
+  pgdata:
+  ollama:

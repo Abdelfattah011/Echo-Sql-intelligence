@@ -1,0 +1,209 @@
+# ECHO Scheduled Health Reports
+#
+# Sends daily/weekly proactive health reports to management.
+# Runs on a cron schedule and posts to Slack channel.
+
+name: ECHO Scheduled Health Report
+
+on:
+  schedule:
+    # Daily at 9:00 AM UTC
+    - cron: '0 9 * * *'
+    # Weekly on Monday at 9:00 AM UTC
+    - cron: '0 9 * * 1'
+  workflow_dispatch:
+    inputs:
+      report_type:
+        description: 'Report type'
+        required: true
+        default: 'daily'
+        type: choice
+        options:
+          - daily
+          - weekly
+
+jobs:
+  generate-report:
+    name: Generate & Send Health Report
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v4
+
+      - name: Install Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Generate benchmark database
+        run: python -m benchmark.data_generator
+
+      - name: Run full benchmark
+        run: python -m benchmark.run_benchmark
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+
+      - name: Load benchmark to PostgreSQL
+        if: env.DATABASE_URL != ''
+        run: python -m benchmark.load_benchmark
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          GITHUB_SHA: ${{ github.sha }}
+
+      - name: Generate Health Report
+        id: report
+        run: |
+          python -c "
+          import json
+          import os
+          from datetime import datetime, timedelta
+
+          # Load benchmark results
+          with open('benchmark/benchmark_results.json') as f:
+              data = json.load(f)
+
+          summary = data.get('summary', {})
+          mode = data.get('mode', 'full')
+
+          # Load baseline for comparison
+          baseline_data = {}
+          try:
+              with open('benchmark/baseline.json') as f:
+                  baseline_data = json.load(f)
+          except:
+              pass
+
+          # Build report
+          report_type = os.getenv('REPORT_TYPE', 'daily')
+          now = datetime.utcnow()
+          report_date = now.strftime('%Y-%m-%d %H:%M UTC')
+
+          summary_data = data.get('summary', {})
+          total_cases = summary_data.get('total_cases', 0)
+          detection_rate = summary_data.get('detection_rate', 0)
+          false_positive_rate = summary_data.get('false_positive_rate', 0)
+          avg_time = summary_data.get('average_execution_time_ms', 0)
+
+          # Compare with baseline
+          baseline_detection = 0
+          if baseline_data.get('full', {}).get('summary', {}).get('detection_rate'):
+              baseline_detection = baseline_data['full']['summary']['detection_rate']
+
+          detection_trend = '🟢 Stable'
+          if detection_rate < baseline_detection - 5:
+              detection_trend = '🔴 DECLINED'
+          elif detection_rate > baseline_detection + 5:
+              detection_trend = '🟢 IMPROVED'
+
+          false_positive_trend = '🟢 Stable'
+          baseline_fp = baseline_data.get('full', {}).get('summary', {}).get('false_positive_rate', 0)
+          if summary.get('false_positive_rate', 0) > baseline_fp + 5:
+              false_positive_trend = '🔴 INCREASED'
+
+          # Build Slack message
+          slack_msg = {
+              'blocks': [
+                  {
+                      'type': 'header',
+                      'text': {'type': 'plain_text', 'text': f'◈ ECHO Health Report - {report_type.title()}'}
+                  },
+                  {
+                      'type': 'section',
+                      'text': {'type': 'mrkdwn', 'text': f'*Date:* {report_date} | *Mode:* Full Benchmark'}
+                  },
+                  {
+                      'type': 'divider'
+                  },
+                  {
+                      'type': 'section',
+                      'text': {'type': 'mrkdwn', 'text': f'*📊 Overall Metrics*'}
+                  },
+                  {
+                      'type': 'section',
+                      'fields': [
+                          {'type': 'mrkdwn', 'text': f'*Total Cases:* {summary.get(\"total_cases\", 0)}'},
+                          {'type': 'mrkdwn', 'text': f'*Detection Rate:* {summary.get(\"detection_rate\", 0)}% {detection_trend}'},
+                          {'type': 'mrkdwn', 'text': f'*False Positive Rate:* {summary.get(\"false_positive_rate\", 0)}% {false_positive_trend}'},
+                          {'type': 'mrkdwn', 'text': f'*Avg Engine Time:* {summary.get(\"average_execution_time_ms\", 0)} ms'},
+                          {'type': 'mrkdwn', 'text': f'*Detector Errors:* {summary.get(\"detector_errors\", 0)}'},
+                          {'type': 'mrkdwn', 'text': f'*Baseline Detection:* {baseline_detection}%'}
+                      ]
+                  },
+                  {
+                      'type': 'section',
+                      'text': {'type': 'mrkdwn', 'text': f'*🎯 Detection by Bug Type*'}
+                  }
+              ]
+          }
+
+          # Add per-type metrics
+          per_type = summary.get('per_type', {})
+          for bug_type, metrics in per_type.items():
+              slack_msg['blocks'].append({
+                  'type': 'section',
+                  'fields': [
+                      {'type': 'mrkdwn', 'text': f'*{bug_type}*'},
+                      {'type': 'mrkdwn', 'text': f'{metrics.get(\"detected\", 0)}/{metrics.get(\"total\", 0)} ({metrics.get(\"detection_rate\", 0)}%)'},
+                      {'type': 'mrkdwn', 'text': f'Right Step: {metrics.get(\"right_step_accuracy\", 0)}%'},
+                      {'type': 'mrkdwn', 'text': f'Coverage: {metrics.get(\"right_step_coverage\", 0)}%'}
+                  ]
+              })
+
+          # Add footer
+          slack_msg['blocks'].extend([
+              {'type': 'divider'},
+              {
+                  'type': 'context',
+                  'elements': [
+                      {'type': 'mrkdwn', 'text': f'ECHO SQL Intelligence • Generated {report_date}'}
+                  ]
+              }
+          ])
+
+          import json as json_module
+          print(f'SLACK_PAYLOAD={json_module.dumps(slack_msg)}')
+          print(f'REPORT_DATE={report_date}')
+          print(f'REPORT_TYPE={report_type}')
+          " > report_output.txt
+
+          # Extract the payload
+          SLACK_PAYLOAD=$(grep '^SLACK_PAYLOAD=' report_output.txt | cut -d'=' -f2-)
+          echo "slack_payload=$SLACK_PAYLOAD" >> $GITHUB_OUTPUT
+        env:
+          REPORT_TYPE: ${{ github.event.inputs.report_type || 'daily' }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+
+      - name: Send to Slack
+        if: env.SLACK_WEBHOOK_URL != ''
+        run: |
+          curl -X POST -H 'Content-type: application/json' \
+            --data "${{ steps.report.outputs.slack_payload }}" \
+            $SLACK_WEBHOOK_URL
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+
+      - name: Send to Slack (Channel)
+        if: env.SLACK_BOT_TOKEN != '' && env.SLACK_CHANNEL_ID != ''
+        run: |
+          python -c "
+          import os
+          import json
+          from slack_sdk import WebClient
+          client = WebClient(token=os.environ['SLACK_BOT_TOKEN'])
+          payload = json.loads(os.environ['SLACK_PAYLOAD'])
+          client.chat_postMessage(
+              channel=os.environ['SLACK_CHANNEL_ID'],
+              blocks=payload['blocks'],
+              text='ECHO Health Report'
+          )
+          "
+        env:
+          SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+          SLACK_CHANNEL_ID: ${{ secrets.SLACK_CHANNEL_ID }}
+          SLACK_PAYLOAD: ${{ steps.report.outputs.slack_payload }}

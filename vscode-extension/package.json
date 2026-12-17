@@ -1,0 +1,244 @@
+{
+  "name": "echo-sql-lsp",
+  "displayName": "ECHO SQL Language Server",
+  "description": "Advanced SQL language server for ECHO - inline diagnostics, code actions, hover docs, completions, and semantic highlighting for SQL bugs",
+  "version": "1.0.0",
+  "publisher": "echo-team",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Programming Languages",
+    "Linters",
+    "Snippets"
+  ],
+  "keywords": [
+    "sql",
+    "lsp",
+    "echo",
+    "database",
+    "data-quality",
+    "sql-analysis",
+    "bug-detection"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "languages": [
+      {
+        "id": "sql",
+        "aliases": ["SQL", "Structured Query Language"],
+        "extensions": [".sql", ".ddl", ".dml"],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "sql",
+        "scopeName": "source.sql",
+        "path": "./syntaxes/sql.tmLanguage.json"
+      }
+    ],
+    "configuration": {
+      "type": "object",
+      "title": "ECHO SQL LSP",
+      "properties": {
+        "echo.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable ECHO SQL Language Server"
+        },
+        "echo.dialect": {
+          "type": "string",
+          "default": "duckdb",
+          "enum": ["duckdb", "postgres", "mysql", "sqlite", "mssql", "tsql", "bigquery", "snowflake"],
+          "description": "SQL dialect to use for analysis"
+        },
+        "echo.schemaPath": {
+          "type": "string",
+          "default": "",
+          "description": "Path to schema file (CREATE TABLE statements) for semantic validation"
+        },
+        "echo.diagnosticSeverity": {
+          "type": "string",
+          "default": "error",
+          "enum": ["error", "warning", "information", "hint"],
+          "description": "Default severity for ECHO diagnostics"
+        },
+        "echo.showInlineHints": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show inlay hints for confidence scores and fix suggestions"
+        },
+        "echo.enableSemanticHighlighting": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable semantic token highlighting for SQL elements"
+        },
+        "echo.enableCodeActions": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable code actions (quick fixes) for detected issues"
+        },
+        "echo.enableHover": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable hover documentation for issues"
+        },
+        "echo.enableCompletions": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable SQL completions"
+        },
+        "echo.enableDocumentSymbols": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable document symbols for outline view"
+        },
+        "echo.autoAnalyzeOnSave": {
+          "type": "boolean",
+          "default": true,
+          "description": "Automatically analyze SQL files on save"
+        },
+        "echo.analyzeOnType": {
+          "type": "boolean",
+          "default": false,
+          "description": "Analyze as you type (debounced)"
+        },
+        "echo.debounceMs": {
+          "type": "number",
+          "default": 500,
+          "description": "Debounce time in milliseconds for on-type analysis"
+        }
+      }
+    },
+    "commands": [
+      {
+        "command": "echo.analyzeFile",
+        "title": "ECHO: Analyze Current File",
+        "category": "ECHO"
+      },
+      {
+        "command": "echo.analyzeSelection",
+        "title": "ECHO: Analyze Selection",
+        "category": "ECHO"
+      },
+      {
+        "command": "echo.showReport",
+        "title": "ECHO: Show Investigation Report",
+        "category": "ECHO"
+      },
+      {
+        "command": "echo.applyFix",
+        "title": "ECHO: Apply Suggested Fix",
+        "category": "ECHO"
+      },
+      {
+        "command": "echo.openScoreboard",
+        "title": "ECHO: Open Benchmark Scoreboard",
+        "category": "ECHO"
+      },
+      {
+        "command": "echo.clearDiagnostics",
+        "title": "ECHO: Clear Diagnostics",
+        "category": "ECHO"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "echo.analyzeFile",
+        "key": "ctrl+shift+e",
+        "mac": "cmd+shift+e",
+        "when": "editorTextFocus && resourceLangId == sql"
+      },
+      {
+        "command": "echo.showReport",
+        "key": "ctrl+shift+r",
+        "mac": "cmd+shift+r",
+        "when": "editorTextFocus && resourceLangId == sql"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "echo.analyzeFile",
+          "when": "resourceLangId == sql",
+          "group": "navigation@1"
+        },
+        {
+          "command": "echo.analyzeSelection",
+          "when": "resourceLangId == sql && editorHasSelection",
+          "group": "navigation@2"
+        },
+        {
+          "command": "echo.showReport",
+          "when": "resourceLangId == sql",
+          "group": "navigation@3"
+        }
+      ],
+      "editor/title": [
+        {
+          "command": "echo.analyzeFile",
+          "when": "resourceLangId == sql",
+          "group": "navigation@1"
+        }
+      ]
+    },
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "echo-explorer",
+          "title": "ECHO",
+          "icon": "resources/echo-icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "echo-explorer": [
+        {
+          "id": "echo.issuesView",
+          "name": "Issues",
+          "type": "tree"
+        },
+        {
+          "id": "echo.scoreboardView",
+          "name": "Scoreboard",
+          "type": "tree"
+        },
+        {
+          "id": "echo.schemaView",
+          "name": "Schema",
+          "type": "tree"
+        }
+      ]
+    },
+    "viewsWelcome": [
+      {
+        "view": "echo.issuesView",
+        "contents": "No SQL files open. Open a .sql file to see ECHO analysis."
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "lint": "eslint src --ext ts",
+    "test": "node ./out/test/runTest.js"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.80.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.3.0",
+    "eslint": "^8.50.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "vscode-test": "^1.6.0"
+  },
+  "dependencies": {
+    "vscode-languageclient": "^9.0.0",
+    "vscode-languageserver": "^9.0.0",
+    "vscode-languageserver-protocol": "^3.17.0",
+    "vscode-languageserver-textdocument": "^1.0.0",
+    "vscode-languageserver-types": "^3.17.0"
+  }
+}

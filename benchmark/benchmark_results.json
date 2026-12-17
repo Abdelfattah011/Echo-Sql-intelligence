@@ -1,0 +1,841 @@
+{
+    "mode": "quick",
+    "summary": {
+        "total_cases": 22,
+        "broken_cases": 20,
+        "clean_cases": 2,
+        "detected_cases": 20,
+        "failed_cases": 0,
+        "extra_findings_cases": 17,
+        "detection_rate": 100.0,
+        "right_step_accuracy": 25.0,
+        "right_step_coverage": 25.0,
+        "false_positives": 0,
+        "false_positive_rate": 0.0,
+        "average_execution_time_ms": 15.91,
+        "average_wall_clock_time_ms": 120.01,
+        "detector_errors": 0,
+        "per_type": {
+            "JOIN Fan-out": {
+                "total": 1,
+                "detected": 1,
+                "detection_rate": 100.0,
+                "right_step": 1,
+                "right_step_accuracy": 100.0,
+                "right_step_coverage": 100.0
+            },
+            "Inflated Totals": {
+                "total": 1,
+                "detected": 1,
+                "detection_rate": 100.0,
+                "right_step": 1,
+                "right_step_accuracy": 100.0,
+                "right_step_coverage": 100.0
+            },
+            "Lost Rows in a LEFT JOIN": {
+                "total": 1,
+                "detected": 1,
+                "detection_rate": 100.0,
+                "right_step": 1,
+                "right_step_accuracy": 100.0,
+                "right_step_coverage": 100.0
+            },
+            "NULL Join Keys": {
+                "total": 1,
+                "detected": 1,
+                "detection_rate": 100.0,
+                "right_step": 1,
+                "right_step_accuracy": 100.0,
+                "right_step_coverage": 100.0
+            },
+            "Key Type Mismatch": {
+                "total": 1,
+                "detected": 1,
+                "detection_rate": 100.0,
+                "right_step": 1,
+                "right_step_accuracy": 100.0,
+                "right_step_coverage": 100.0
+            }
+        }
+    },
+    "results": [
+        {
+            "case_id": "FANOUT_001",
+            "bug_type": "JOIN Fan-out",
+            "expected_step": "step_2",
+            "is_clean": false,
+            "detected": true,
+            "right_step": true,
+            "false_positive": false,
+            "detected_bug_types": [
+                "Possible JOIN Fan-out"
+            ],
+            "extra_bug_types": [],
+            "suspicious_steps": [
+                "step_2"
+            ],
+            "execution_time_ms": 106.12,
+            "wall_clock_ms": 1021.76,
+            "detector_times_ms": {
+                "FanOutDetector": 9.51,
+                "GeneralAnomalyDetector": 0.07,
+                "InflatedTotalsDetector": 0.03,
+                "KeyTypeMismatchDetector": 2.8,
+                "LostRowsDetector": 0.01,
+                "NullJoinKeysDetector": 1.66
+            },
+            "detector_errors": 0,
+            "detector_error_details": [],
+            "error": null,
+            "fix_proposed": true,
+            "fix_status": "suggested",
+            "fix_passed": true,
+            "rows_before": 30000,
+            "rows_after": 10000
+        },
+        {
+            "case_id": "TOTALS_001",
+            "bug_type": "Inflated Totals",
+            "expected_step": "step_2",
+            "is_clean": false,
+            "detected": true,
+            "right_step": true,
+            "false_positive": false,
+            "detected_bug_types": [
+                "Possible JOIN Fan-out",
+                "Inflated Aggregate"
+            ],
+            "extra_bug_types": [
+                "Possible JOIN Fan-out"
+            ],
+            "suspicious_steps": [
+                "step_2",
+                "step_2"
+            ],
+            "execution_time_ms": 33.5,
+            "wall_clock_ms": 494.48,
+            "detector_times_ms": {
+                "FanOutDetector": 3.66,
+                "GeneralAnomalyDetector": 0.05,
+                "InflatedTotalsDetector": 0.06,
+                "KeyTypeMismatchDetector": 1.26,
+                "LostRowsDetector": 0.01,
+                "NullJoinKeysDetector": 1.05
+            },
+            "detector_errors": 0,
+            "detector_error_details": [],
+            "error": null,
+            "fix_proposed": true,
+            "fix_status": "verified",
+            "fix_passed": true,
+            "rows_before": 1,
+            "rows_after": 1
+        },
+        {
+            "case_id": "LOST_ROWS_001",
+            "bug_type": "Lost Rows in a LEFT JOIN",
+            "expected_step": "step_2",
+            "is_clean": false,
+            "detected": true,
+            "right_step": true,
+            "false_positive": false,
+            "detected_bug_types": [
+                "Lost Rows in a LEFT JOIN",
+                "Possible JOIN Fan-out"
+            ],
+            "extra_bug_types": [
+                "Possible JOIN Fan-out"
+            ],
+            "suspicious_steps": [
+                "step_2",
+                "step_2"
+            ],
+            "execution_time_ms": 21.56,
+            "wall_clock_ms": 259.14,
+            "detector_times_ms": {
+                "FanOutDetector": 5.31,
+                "GeneralAnomalyDetector": 0.05,
+                "InflatedTotalsDetector": 0.02,
+                "KeyTypeMismatchDetector": 1.11,
+                "LostRowsDetector": 0.03,
+                "NullJoinKeysDetector": 1.76
+            },
+            "detector_errors": 0,
+            "detector_error_details": [],
+            "error": null,
+            "fix_proposed": true,
+            "fix_status": "suggested",
+            "fix_passed": true,
+            "rows_before": 5,
+            "rows_after": 4
+        },
+        {
+            "case_id": "NULL_KEYS_001",
+            "bug_type": "NULL Join Keys",
+            "expected_step": "step_2",
+            "is_clean": false,
+            "detected": true,
+            "right_step": true,
+            "false_positive": false,
+            "detected_bug_types": [
+                "NULL Join Keys"
+            ],
+            "extra_bug_types": [],
+            "suspicious_steps": [
+                "step_2"
+            ],
+            "execution_time_ms": 12.54,
+            "wall_clock_ms": 49.14,
+            "detector_times_ms": {
+                "FanOutDetector": 0.05,
+                "GeneralAnomalyDetector": 0.04,
+                "InflatedTotalsDetector": 0.01,
+                "KeyTypeMismatchDetector": 1.14,
+                "LostRowsDetector": 0.01,
+                "NullJoinKeysDetector": 1.86
+            },
+            "detector_errors": 0,
+            "detector_error_details": [],
+            "error": null,
+            "fix_proposed": false,
+            "fix_status": "suggested",
+            "fix_passed": null,
+            "rows_before": null,
+            "rows_after": null
+        },
+        {
+            "case_id": "TYPE_MISMATCH_001",
+            "bug_type": "Key Type Mismatch",
+            "expected_step": "step_2",
+            "is_clean": false,
+            "detected": true,
+            "right_step": true,
+            "false_positive": false,
+            "detected_bug_types": [
+                "Join Key Type Mismatch"
+            ],
+            "extra_bug_types": [],
+            "suspicious_steps": [
+                "step_2"
+            ],
+            "execution_time_ms": 13.6,
+            "wall_clock_ms": 54.97,
+            "detector_times_ms": {
+                "FanOutDetector": 0.11,
+                "GeneralAnomalyDetector": 0.08,
+                "InflatedTotalsDetector": 0.02,
+                "KeyTypeMismatchDetector": 1.3,
+                "LostRowsDetector": 0.01,
+                "NullJoinKeysDetector": 1.03
+            },
+            "detector_errors": 0,
+            "detector_error_details": [],
+            "error": null,
+            "fix_proposed": false,
+            "fix_status": "suggested",
+            "fix_passed": null,
+            "rows_before": null,
+            "rows_after": null
+        },
+        {
+            "case_id": "CLEAN_001",
+            "bug_type": "Clean",
+            "expected_step": null,
+            "is_clean": true,
+            "detected": false,
+            "right_step": false,
+            "false_positive": false,
+            "detected_bug_types": [],
+            "extra_bug_types": [],
+            "suspicious_steps": [],
+            "execution_time_ms": 8.92,
+            "wall_clock_ms": 42.28,
+            "detector_times_ms": {
+                "FanOutDetector": 0.05,
+                "GeneralAnomalyDetector": 0.04,
+                "InflatedTotalsDetector": 0.02,
+                "KeyTypeMismatchDetector": 0.01,
+                "LostRowsDetector": 0.0,
+                "NullJoinKeysDetector": 0.01
+            },
+            "detector_errors": 0,
+            "detector_error_details": [],
+            "error": null,
+            "fix_proposed": false,
+            "fix_status": "none",
+            "fix_passed": null,
+            "rows_before": null,
+            "rows_after": null
+        },
+        {
+            "case_id": "CLEAN_002",
+            "bug_type": "Clean",
+            "expected_step": null,
+            "is_clean": true,
+            "detected": false,
+            "right_step": false,
+            "false_positive": false,
+            "detected_bug_types": [],
+            "extra_bug_types": [],
+            "suspicious_steps": [],
+            "execution_time_ms": 7.99,
+            "wall_clock_ms": 42.85,
+            "detector_times_ms": {
+                "FanOutDetector": 0.05,
+                "GeneralAnomalyDetector": 0.04,
+                "InflatedTotalsDetector": 0.02,
+                "KeyTypeMismatchDetector": 0.01,
+                "LostRowsDetector": 0.0,
+                "NullJoinKeysDetector": 0.01
+            },
+            "detector_errors": 0,
+            "detector_error_details": [],
+            "error": null,
+            "fix_proposed": false,
+            "fix_status": "none",
+            "fix_passed": null,
+            "rows_before": null,
+            "rows_after": null
+        },
+        {
+            "case_id": "fuzz_op_1409",
+            "bug_type": "invalid_operator",
+            "expected_step": null,
+            "is_clean": false,
+            "detected": true,
+            "right_step": false,
+            "false_positive": false,
+            "detected_bug_types": [
+                "SQL Syntax Error"
+            ],
+            "extra_bug_types": [
+                "SQL Syntax Error"
+            ],
+            "suspicious_steps": [
+                "step_1"
+            ],
+            "execution_time_ms": 4.57,
+            "wall_clock_ms": 85.86,
+            "detector_times_ms": {
+                "FanOutDetector": 0.01,
+                "GeneralAnomalyDetector": 0.04,
+                "InflatedTotalsDetector": 0.01,
+                "KeyTypeMismatchDetector": 0.0,
+                "LostRowsDetector": 0.0,
+                "NullJoinKeysDetector": 0.0
+            },
+            "detector_errors": 0,
+            "detector_error_details": [],
+            "error": null,
+            "fix_proposed": false,
+            "fix_status": "suggested",
+            "fix_passed": null,
+            "rows_before": null,
+            "rows_after": null
+        },
+        {
+            "case_id": "fuzz_rand_0002",
+            "bug_type": "synthetic_fuzz",
+            "expected_step": null,
+            "is_clean": false,
+            "detected": true,
+            "right_step": false,
+            "false_positive": false,
+            "detected_bug_types": [
+                "SQL Syntax Error"
+            ],
+            "extra_bug_types": [
+                "SQL Syntax Error"
+            ],
+            "suspicious_steps": [
+                "step_1"
+            ],
+            "execution_time_ms": 5.61,
+            "wall_clock_ms": 40.79,
+            "detector_times_ms": {
+                "FanOutDetector": 0.0,
+                "GeneralAnomalyDetector": 0.04,
+                "InflatedTotalsDetector": 0.01,
+                "KeyTypeMismatchDetector": 0.0,
+                "LostRowsDetector": 0.0,
+                "NullJoinKeysDetector": 0.0
+            },
+            "detector_errors": 0,
+            "detector_error_details": [],
+            "error": null,
+            "fix_proposed": false,
+            "fix_status": "suggested",
+            "fix_passed": null,
+            "rows_before": null,
+            "rows_after": null
+        },
+        {
+            "case_id": "fuzz_clause_4257",
+            "bug_type": "clause_order",
+            "expected_step": null,
+            "is_clean": false,
+            "detected": true,
+            "right_step": false,
+            "false_positive": false,
+            "detected_bug_types": [
+                "SQL Reference Error (unknown table/column or incompatible types)"
+            ],
+            "extra_bug_types": [
+                "SQL Reference Error (unknown table/column or incompatible types)"
+            ],
+            "suspicious_steps": [
+                "step_1"
+            ],
+            "execution_time_ms": 30.29,
+            "wall_clock_ms": 64.48,
+            "detector_times_ms": {
+                "FanOutDetector": 0.06,
+                "GeneralAnomalyDetector": 0.05,
+                "InflatedTotalsDetector": 0.02,
+                "KeyTypeMismatchDetector": 0.02,
+                "LostRowsDetector": 0.01,
+                "NullJoinKeysDetector": 0.02
+            },
+            "detector_errors": 0,
+            "detector_error_details": [],
+            "error": null,
+            "fix_proposed": false,
+            "fix_status": "suggested",
+            "fix_passed": null,
+            "rows_before": null,
+            "rows_after": null
+        },
+        {
+            "case_id": "fuzz_str_3615",
+            "bug_type": "unclosed_string",
+            "expected_step": null,
+            "is_clean": false,
+            "detected": true,
+            "right_step": false,
+            "false_positive": false,
+            "detected_bug_types": [
+                "SQL Syntax Error"
+            ],
+            "extra_bug_types": [
+                "SQL Syntax Error"
+            ],
+            "suspicious_steps": [
+                "step_1"
+            ],
+            "execution_time_ms": 5.56,
+            "wall_clock_ms": 38.61,
+            "detector_times_ms": {
+                "FanOutDetector": 0.0,
+                "GeneralAnomalyDetector": 0.04,
+                "InflatedTotalsDetector": 0.01,
+                "KeyTypeMismatchDetector": 0.0,
+                "LostRowsDetector": 0.0,
+                "NullJoinKeysDetector": 0.0
+            },
+            "detector_errors": 0,
+            "detector_error_details": [],
+            "error": null,
+            "fix_proposed": false,
+            "fix_status": "suggested",
+            "fix_passed": null,
+            "rows_before": null,
+            "rows_after": null
+        },
+        {
+            "case_id": "REAL_PATTERN_00000",
+            "bug_type": "Enterprise Anomaly",
+            "expected_step": null,
+            "is_clean": false,
+            "detected": true,
+            "right_step": false,
+            "false_positive": false,
+            "detected_bug_types": [
+                "SQL Reference Error (unknown table/column or incompatible types)"
+            ],
+            "extra_bug_types": [
+                "SQL Reference Error (unknown table/column or incompatible types)"
+            ],
+            "suspicious_steps": [
+                "step_1"
+            ],
+            "execution_time_ms": 24.05,
+            "wall_clock_ms": 60.63,
+            "detector_times_ms": {
+                "FanOutDetector": 0.01,
+                "GeneralAnomalyDetector": 0.05,
+                "InflatedTotalsDetector": 0.01,
+                "KeyTypeMismatchDetector": 0.01,
+                "LostRowsDetector": 0.0,
+                "NullJoinKeysDetector": 0.0
+            },
+            "detector_errors": 0,
+            "detector_error_details": [],
+            "error": null,
+            "fix_proposed": false,
+            "fix_status": "suggested",
+            "fix_passed": null,
+            "rows_before": null,
+            "rows_after": null
+        },
+        {
+            "case_id": "ECHO_HEAVY_00001",
+            "bug_type": "Enterprise Bug Case",
+            "expected_step": null,
+            "is_clean": false,
+            "detected": true,
+            "right_step": false,
+            "false_positive": false,
+            "detected_bug_types": [
+                "SQL Syntax Error"
+            ],
+            "extra_bug_types": [
+                "SQL Syntax Error"
+            ],
+            "suspicious_steps": [
+                "step_1"
+            ],
+            "execution_time_ms": 4.5,
+            "wall_clock_ms": 39.7,
+            "detector_times_ms": {
+                "FanOutDetector": 0.01,
+                "GeneralAnomalyDetector": 0.05,
+                "InflatedTotalsDetector": 0.01,
+                "KeyTypeMismatchDetector": 0.01,
+                "LostRowsDetector": 0.0,
+                "NullJoinKeysDetector": 0.01
+            },
+            "detector_errors": 0,
+            "detector_error_details": [],
+            "error": null,
+            "fix_proposed": false,
+            "fix_status": "suggested",
+            "fix_passed": null,
+            "rows_before": null,
+            "rows_after": null
+        },
+        {
+            "case_id": "real_semantic_01",
+            "bug_type": "Unnecessary DISTINCT",
+            "expected_step": null,
+            "is_clean": false,
+            "detected": true,
+            "right_step": false,
+            "false_positive": false,
+            "detected_bug_types": [
+                "SQL Reference Error (unknown table/column or incompatible types)"
+            ],
+            "extra_bug_types": [
+                "SQL Reference Error (unknown table/column or incompatible types)"
+            ],
+            "suspicious_steps": [
+                "step_1"
+            ],
+            "execution_time_ms": 10.19,
+            "wall_clock_ms": 43.61,
+            "detector_times_ms": {
+                "FanOutDetector": 0.07,
+                "GeneralAnomalyDetector": 0.09,
+                "InflatedTotalsDetector": 0.02,
+                "KeyTypeMismatchDetector": 0.02,
+                "LostRowsDetector": 0.01,
+                "NullJoinKeysDetector": 0.01
+            },
+            "detector_errors": 0,
+            "detector_error_details": [],
+            "error": null,
+            "fix_proposed": false,
+            "fix_status": "suggested",
+            "fix_passed": null,
+            "rows_before": null,
+            "rows_after": null
+        },
+        {
+            "case_id": "real_semantic_02",
+            "bug_type": "Non-grouped column",
+            "expected_step": null,
+            "is_clean": false,
+            "detected": true,
+            "right_step": false,
+            "false_positive": false,
+            "detected_bug_types": [
+                "SQL Reference Error (unknown table/column or incompatible types)"
+            ],
+            "extra_bug_types": [
+                "SQL Reference Error (unknown table/column or incompatible types)"
+            ],
+            "suspicious_steps": [
+                "step_1"
+            ],
+            "execution_time_ms": 10.24,
+            "wall_clock_ms": 41.71,
+            "detector_times_ms": {
+                "FanOutDetector": 0.03,
+                "GeneralAnomalyDetector": 0.03,
+                "InflatedTotalsDetector": 0.01,
+                "KeyTypeMismatchDetector": 0.01,
+                "LostRowsDetector": 0.0,
+                "NullJoinKeysDetector": 0.01
+            },
+            "detector_errors": 0,
+            "detector_error_details": [],
+            "error": null,
+            "fix_proposed": false,
+            "fix_status": "suggested",
+            "fix_passed": null,
+            "rows_before": null,
+            "rows_after": null
+        },
+        {
+            "case_id": "real_logic_01",
+            "bug_type": "Reversed BETWEEN",
+            "expected_step": null,
+            "is_clean": false,
+            "detected": true,
+            "right_step": false,
+            "false_positive": false,
+            "detected_bug_types": [
+                "SQL Reference Error (unknown table/column or incompatible types)"
+            ],
+            "extra_bug_types": [
+                "SQL Reference Error (unknown table/column or incompatible types)"
+            ],
+            "suspicious_steps": [
+                "step_2"
+            ],
+            "execution_time_ms": 6.32,
+            "wall_clock_ms": 35.72,
+            "detector_times_ms": {
+                "FanOutDetector": 0.04,
+                "GeneralAnomalyDetector": 0.03,
+                "InflatedTotalsDetector": 0.01,
+                "KeyTypeMismatchDetector": 0.01,
+                "LostRowsDetector": 0.0,
+                "NullJoinKeysDetector": 0.01
+            },
+            "detector_errors": 0,
+            "detector_error_details": [],
+            "error": null,
+            "fix_proposed": false,
+            "fix_status": "suggested",
+            "fix_passed": null,
+            "rows_before": null,
+            "rows_after": null
+        },
+        {
+            "case_id": "real_logic_02",
+            "bug_type": "NULL Comparison",
+            "expected_step": null,
+            "is_clean": false,
+            "detected": true,
+            "right_step": false,
+            "false_positive": false,
+            "detected_bug_types": [
+                "SQL Reference Error (unknown table/column or incompatible types)"
+            ],
+            "extra_bug_types": [
+                "SQL Reference Error (unknown table/column or incompatible types)"
+            ],
+            "suspicious_steps": [
+                "step_1"
+            ],
+            "execution_time_ms": 10.1,
+            "wall_clock_ms": 39.29,
+            "detector_times_ms": {
+                "FanOutDetector": 0.04,
+                "GeneralAnomalyDetector": 0.03,
+                "InflatedTotalsDetector": 0.01,
+                "KeyTypeMismatchDetector": 0.01,
+                "LostRowsDetector": 0.0,
+                "NullJoinKeysDetector": 0.01
+            },
+            "detector_errors": 0,
+            "detector_error_details": [],
+            "error": null,
+            "fix_proposed": false,
+            "fix_status": "suggested",
+            "fix_passed": null,
+            "rows_before": null,
+            "rows_after": null
+        },
+        {
+            "case_id": "real_logic_03",
+            "bug_type": "Contradictory AND",
+            "expected_step": null,
+            "is_clean": false,
+            "detected": true,
+            "right_step": false,
+            "false_positive": false,
+            "detected_bug_types": [
+                "SQL Reference Error (unknown table/column or incompatible types)"
+            ],
+            "extra_bug_types": [
+                "SQL Reference Error (unknown table/column or incompatible types)"
+            ],
+            "suspicious_steps": [
+                "step_1"
+            ],
+            "execution_time_ms": 10.68,
+            "wall_clock_ms": 39.87,
+            "detector_times_ms": {
+                "FanOutDetector": 0.05,
+                "GeneralAnomalyDetector": 0.04,
+                "InflatedTotalsDetector": 0.02,
+                "KeyTypeMismatchDetector": 0.01,
+                "LostRowsDetector": 0.01,
+                "NullJoinKeysDetector": 0.01
+            },
+            "detector_errors": 0,
+            "detector_error_details": [],
+            "error": null,
+            "fix_proposed": false,
+            "fix_status": "suggested",
+            "fix_passed": null,
+            "rows_before": null,
+            "rows_after": null
+        },
+        {
+            "case_id": "real_semantic_04",
+            "bug_type": "Aggregate in WHERE",
+            "expected_step": null,
+            "is_clean": false,
+            "detected": true,
+            "right_step": false,
+            "false_positive": false,
+            "detected_bug_types": [
+                "SQL Reference Error (unknown table/column or incompatible types)"
+            ],
+            "extra_bug_types": [
+                "SQL Reference Error (unknown table/column or incompatible types)"
+            ],
+            "suspicious_steps": [
+                "step_1"
+            ],
+            "execution_time_ms": 9.21,
+            "wall_clock_ms": 41.85,
+            "detector_times_ms": {
+                "FanOutDetector": 0.03,
+                "GeneralAnomalyDetector": 0.03,
+                "InflatedTotalsDetector": 0.01,
+                "KeyTypeMismatchDetector": 0.01,
+                "LostRowsDetector": 0.0,
+                "NullJoinKeysDetector": 0.01
+            },
+            "detector_errors": 0,
+            "detector_error_details": [],
+            "error": null,
+            "fix_proposed": false,
+            "fix_status": "suggested",
+            "fix_passed": null,
+            "rows_before": null,
+            "rows_after": null
+        },
+        {
+            "case_id": "real_syntax_01",
+            "bug_type": "Missing FROM",
+            "expected_step": null,
+            "is_clean": false,
+            "detected": true,
+            "right_step": false,
+            "false_positive": false,
+            "detected_bug_types": [
+                "SQL Reference Error (unknown table/column or incompatible types)"
+            ],
+            "extra_bug_types": [
+                "SQL Reference Error (unknown table/column or incompatible types)"
+            ],
+            "suspicious_steps": [
+                "step_1"
+            ],
+            "execution_time_ms": 4.93,
+            "wall_clock_ms": 32.02,
+            "detector_times_ms": {
+                "FanOutDetector": 0.01,
+                "GeneralAnomalyDetector": 0.07,
+                "InflatedTotalsDetector": 0.02,
+                "KeyTypeMismatchDetector": 0.01,
+                "LostRowsDetector": 0.0,
+                "NullJoinKeysDetector": 0.01
+            },
+            "detector_errors": 0,
+            "detector_error_details": [],
+            "error": null,
+            "fix_proposed": false,
+            "fix_status": "suggested",
+            "fix_passed": null,
+            "rows_before": null,
+            "rows_after": null
+        },
+        {
+            "case_id": "real_syntax_02",
+            "bug_type": "Invalid Operator",
+            "expected_step": null,
+            "is_clean": false,
+            "detected": true,
+            "right_step": false,
+            "false_positive": false,
+            "detected_bug_types": [
+                "SQL Syntax Error"
+            ],
+            "extra_bug_types": [
+                "SQL Syntax Error"
+            ],
+            "suspicious_steps": [
+                "step_1"
+            ],
+            "execution_time_ms": 4.81,
+            "wall_clock_ms": 34.43,
+            "detector_times_ms": {
+                "FanOutDetector": 0.01,
+                "GeneralAnomalyDetector": 0.04,
+                "InflatedTotalsDetector": 0.01,
+                "KeyTypeMismatchDetector": 0.0,
+                "LostRowsDetector": 0.0,
+                "NullJoinKeysDetector": 0.0
+            },
+            "detector_errors": 0,
+            "detector_error_details": [],
+            "error": null,
+            "fix_proposed": false,
+            "fix_status": "suggested",
+            "fix_passed": null,
+            "rows_before": null,
+            "rows_after": null
+        },
+        {
+            "case_id": "real_syntax_03",
+            "bug_type": "Missing Comma",
+            "expected_step": null,
+            "is_clean": false,
+            "detected": true,
+            "right_step": false,
+            "false_positive": false,
+            "detected_bug_types": [
+                "SQL Syntax Error"
+            ],
+            "extra_bug_types": [
+                "SQL Syntax Error"
+            ],
+            "suspicious_steps": [
+                "step_1"
+            ],
+            "execution_time_ms": 4.83,
+            "wall_clock_ms": 37.08,
+            "detector_times_ms": {
+                "FanOutDetector": 0.01,
+                "GeneralAnomalyDetector": 0.04,
+                "InflatedTotalsDetector": 0.01,
+                "KeyTypeMismatchDetector": 0.0,
+                "LostRowsDetector": 0.0,
+                "NullJoinKeysDetector": 0.0
+            },
+            "detector_errors": 0,
+            "detector_error_details": [],
+            "error": null,
+            "fix_proposed": false,
+            "fix_status": "suggested",
+            "fix_passed": null,
+            "rows_before": null,
+            "rows_after": null
+        }
+    ]
+}

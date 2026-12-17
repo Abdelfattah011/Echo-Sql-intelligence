@@ -1,0 +1,40 @@
+# --- SQL Parsing & Engine ---
+sqlglot>=23.0.0
+
+# --- Database & Drivers ---
+duckdb>=0.10.0
+psycopg2-binary>=2.9.9
+sqlalchemy>=2.0.0
+
+# --- Data Handling & Validation ---
+pandas>=2.0.0
+pydantic>=2.0.0
+
+# --- API Layer (FastAPI) ---
+fastapi>=0.110.0
+uvicorn>=0.28.0
+
+# --- Dashboard & UI ---
+streamlit>=1.32.0
+altair>=5.0.0
+requests>=2.31.0
+
+# --- Environment & Utilities ---
+python-dotenv>=1.0.0
+
+# --- Testing (used by CI) ---
+pytest>=8.0.0
+httpx>=0.27.0
+playwright>=1.40.0
+
+# --- Vector Database (Phase 1: Smart Memory) ---
+chromadb>=0.5.0
+sentence-transformers>=3.0.0
+
+# --- Slack Bot ---
+slack-bolt>=1.18.0
+slack-sdk>=3.26.0
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+tenacity>=8.2.0

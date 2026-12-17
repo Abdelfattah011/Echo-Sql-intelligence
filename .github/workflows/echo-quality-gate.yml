@@ -1,0 +1,152 @@
+# ECHO Quality Gate - CI/CD Workflow
+#
+# Runs on every pull request into main, and on every push to main.
+# Fails the pull request if ECHO catches fewer bugs than baseline,
+# or complains about more clean queries, or if performance regresses.
+#
+# Required secrets:
+# - GITHUB_TOKEN (automatically provided)
+# - ECHO_API_URL (optional, for remote ECHO API)
+# - DATABASE_URL (for loading benchmark into PostgreSQL)
+
+name: ECHO Quality Gate
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Benchmark mode'
+        required: true
+        default: 'quick'
+        type: choice
+        options:
+          - quick
+          - full
+
+jobs:
+  quality-gate:
+    name: ECHO Quality Gate
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      # ========================================================================
+      # Setup
+      # ========================================================================
+      - name: Get the code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # Need full history for git_commit in baseline
+
+      - name: Install Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      # ========================================================================
+      # Benchmark Database Setup
+      # ========================================================================
+      - name: Generate benchmark database
+        run: python -m benchmark.data_generator
+        working-directory: .
+
+      # ========================================================================
+      # Run Benchmark
+      # ========================================================================
+      - name: Run benchmark (quick mode)
+        if: github.event.inputs.mode != 'full'
+        run: python -m benchmark.run_benchmark --quick --check
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+
+      - name: Run benchmark (full mode)
+        if: github.event.inputs.mode == 'full' || github.event_name == 'push'
+        run: python -m benchmark.run_benchmark --check
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+
+      # ========================================================================
+      # Load Results to PostgreSQL (if DATABASE_URL provided)
+      # ========================================================================
+      - name: Load benchmark to PostgreSQL
+        if: env.DATABASE_URL != ''
+        run: python -m benchmark.load_benchmark
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          GITHUB_SHA: ${{ github.sha }}
+
+      # ========================================================================
+      # Save Baseline (only on main branch push)
+      # ========================================================================
+      - name: Update baseline
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: python -m benchmark.run_benchmark --update-baseline
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          GITHUB_SHA: ${{ github.sha }}
+
+      # ========================================================================
+      # Upload Artifacts
+      # ========================================================================
+      - name: Upload benchmark results
+        uses: actions/upload-artifact@v4
+        with:
+          name: echo-benchmark-results
+          path: benchmark/benchmark_results.json
+          retention-days: 30
+
+      - name: Upload baseline
+        uses: actions/upload-artifact@v4
+        with:
+          name: echo-baseline
+          path: benchmark/baseline.json
+          retention-days: 30
+
+      # ========================================================================
+      # GitHub Step Summary
+      # ========================================================================
+      - name: Post results to GitHub Step Summary
+        if: always()
+        run: |
+          if [ -f benchmark/benchmark_results.json ]; then
+            python -c "
+            import json
+            with open('benchmark/benchmark_results.json') as f:
+                data = json.load(f)
+            summary = data.get('summary', {})
+            print(f'# ECHO Benchmark Results')
+            print(f'')
+            print(f'**Mode:** {data.get(\"mode\", \"unknown\")}')
+            print(f'')
+            print(f'## Overall Metrics')
+            print(f'')
+            print(f'| Metric | Value |')
+            print(f'|---|---:|')
+            print(f'| Total Cases | {summary.get(\"total_cases\", 0)} |')
+            print(f'| Broken Cases | {summary.get(\"broken_cases\", 0)} |')
+            print(f'| Clean Cases | {summary.get(\"clean_cases\", 0)} |')
+            print(f'| Failed Cases | {summary.get(\"failed_cases\", 0)} |')
+            print(f'| Detection Rate | {summary.get(\"detection_rate\", 0)}% |')
+            print(f'| Right Step Accuracy | {summary.get(\"right_step_accuracy\", 0)}% |')
+            print(f'| Right Step Coverage | {summary.get(\"right_step_coverage\", 0)}% |')
+            print(f'| False Positives | {summary.get(\"false_positives\", 0)} |')
+            print(f'| False Positive Rate | {summary.get(\"false_positive_rate\", 0)}% |')
+            print(f'| Average Engine Time | {summary.get(\"average_execution_time_ms\", 0)} ms |')
+            print(f'| Average Wall-clock Time | {summary.get(\"average_wall_clock_time_ms\", 0)} ms |')
+            print(f'| Detector Errors | {summary.get(\"detector_errors\", 0)} |')
+            print(f'')
+            print(f'## Results by Bug Type')
+            print(f'')
+            print(f'| Bug Type | Detected | Detection Rate | Right Step Accuracy |')
+            print(f'|---|---:|---:|---:|')
+            for bug_type, metrics in summary.get('per_type', {}).items():
+                print(f'| {bug_type} | {metrics[\"detected\"]}/{metrics[\"total\"]} | {metrics[\"detection_rate\"]}% | {metrics[\"right_step_accuracy\"]}% |')
+          "

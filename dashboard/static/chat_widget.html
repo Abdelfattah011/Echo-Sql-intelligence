@@ -1,0 +1,73 @@
+<!-- ECHO Bot Floating Widget -->
+<div id="echo-bot-widget-inner" style="position: absolute; bottom: 0; right: 0; font-family: Inter, sans-serif; display: flex; flex-direction: column; align-items: flex-end;">
+    <div id="chat-popup" class="hidden" style="width: 330px; height: 360px; background: rgba(12, 18, 30, 0.98); backdrop-filter: blur(20px); border: 1px solid rgba(139, 155, 255, 0.3); border-radius: 16px; margin-bottom: 12px; padding: 16px; display: flex; flex-direction: column; box-shadow: 0 12px 40px rgba(0,0,0,0.6);">
+        <div id="chat-header" style="color: #8b9bff; font-weight: 700; margin-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; font-size: 14px; display: flex; justify-content: space-between; align-items: center;">
+            <span>Super Echo ◈ AI</span>
+            <span id="chat-close" style="cursor:pointer; font-size: 16px; padding: 0 4px;">✕</span>
+        </div>
+        <div id="chat-messages" style="flex-grow: 1; overflow-y: auto; color: #e8ecf6; font-size: 13px; line-height: 1.5; margin-bottom: 10px; padding-right: 4px;">
+            <div style="color: #4fd1c5; margin-bottom: 8px;"><b>Super Echo:</b> أهلاً بك! أنا مساعدك الذكي لـ SQL. اسألني أي شيء. / Hi! I'm your SQL AI Assistant.</div>
+        </div>
+        <input type="text" id="chat-input" placeholder="Type a message..." style="background: rgba(7, 10, 18, 0.9); border: 1px solid rgba(255,255,255,0.15); color: #e8ecf6; padding: 8px; border-radius: 8px; width: 100%; outline: none; font-size: 13px;">
+    </div>
+
+    <div id="robot-icon" title="Super Echo AI Assistant" style="width: 50px; height: 50px; background: linear-gradient(135deg, #8b9bff, #4fd1c5); border-radius: 50%; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 24px; box-shadow: 0 8px 24px rgba(139, 155, 255, 0.4); transition: transform 0.2s ease; user-select: none;">🤖</div>
+</div>
+
+<style>
+.hidden { display: none !important; }
+#chat-input:focus { border-color: #8b9bff; box-shadow: 0 0 10px rgba(139, 155, 255, 0.2); }
+#chat-messages::-webkit-scrollbar { width: 6px; }
+#chat-messages::-webkit-scrollbar-thumb { background: rgba(139, 155, 255, 0.3); border-radius: 4px; }
+</style>
+
+<script>
+(function() {
+    const icon = document.getElementById('robot-icon');
+    const popup = document.getElementById('chat-popup');
+    const closeBtn = document.getElementById('chat-close');
+    const input = document.getElementById('chat-input');
+    const messages = document.getElementById('chat-messages');
+
+    if (icon && popup) {
+        icon.onclick = (e) => {
+            e.stopPropagation();
+            popup.classList.toggle('hidden');
+            if (!popup.classList.contains('hidden') && input) {
+                input.focus();
+            }
+        };
+    }
+
+    if (closeBtn && popup) {
+        closeBtn.onclick = (e) => {
+            e.stopPropagation();
+            popup.classList.add('hidden');
+        };
+    }
+
+    if (input && messages) {
+        input.onkeydown = async (e) => {
+            if (e.key === 'Enter' && input.value.trim()) {
+                const msg = input.value.trim();
+                messages.innerHTML += `<div style="text-align: right; color: #8b9bff; margin-bottom: 8px;"><b>You:</b> ${msg}</div>`;
+                input.value = '';
+                messages.scrollTop = messages.scrollHeight;
+
+                try {
+                    const response = await fetch('http://127.0.0.1:8000/chat', {
+                        method: 'POST',
+                        body: JSON.stringify({ message: msg }),
+                        headers: {'Content-Type': 'application/json'}
+                    });
+                    const data = await response.json();
+                    messages.innerHTML += `<div style="color: #4fd1c5; margin-bottom: 8px;"><b>Super Echo:</b> ${data.response}</div>`;
+                } catch (err) {
+                    messages.innerHTML += `<div style="color: #ff6b81; margin-bottom: 8px;"><b>Error:</b> Could not reach API (port 8000).</div>`;
+                }
+                messages.scrollTop = messages.scrollHeight;
+            }
+        };
+    }
+})();
+</script>
